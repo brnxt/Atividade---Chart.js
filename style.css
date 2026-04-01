@@ -1,0 +1,14 @@
+.body {
+
+    margin: 0;
+    padding: 0;
+}
+
+.grafico {
+    display: flex;
+    height: 1000px;
+    width: 1000px;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+}
